@@ -32,3 +32,10 @@ if __name__ == "__main__":
 
     cost = estimate_base_gas(gas_price_gwei, gas_used, eth_price_usd)
     print(f"Estimated transaction cost on Base: ${cost}")
+
+# sample.py
+def greet(name):
+    print(f"Hello, {name}!")
+
+if __name__ == "__main__":
+    greet("Base Guild")
